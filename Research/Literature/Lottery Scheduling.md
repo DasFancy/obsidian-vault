@@ -119,7 +119,7 @@ My equivalent problem could be NTN propagation delay, gateway processing, missed
 Waldspurger and Weihl (1994) — Final Research Extraction
 
 1. Lottery scheduling implements probabilistic proportional-share allocation using abstract resource tickets. For a single draw, p_i = t_i / sum_j t_j.
-2. Realized allocations fluctuate around expected values. Under independent fixed-probability lotteries, E[W_i] = np_i and Var(W_i) = np_i(1-p_i).
+2. Realized allocations fluctuate around expected values. Under independent fixed-probability lotteries, $E[W_i] = np_i and Var(W_i) = np_i(1-p_i)$.
 3. Waiting time until the first win is geometrically distributed, with expectation 1/p_i. There is no deterministic finite waiting-time guarantee.
 4. Fairness should be validated by comparing expected versus observed allocation, including short and long observation windows.
 5. Ticket inflation demonstrates that unbiased randomness does not guarantee legitimate resource entitlements. Eligibility and weighting policies must be separately controlled.
